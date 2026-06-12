@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f4f4;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 16px 24px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav a,
+button,
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 5px;
+    padding: 10px 14px;
+    background: #f5b700;
+    color: #222;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+main {
+    width: min(1000px, 92%);
+    margin: 24px auto;
+}
+
+.card {
+    margin-bottom: 24px;
+    border-radius: 8px;
+    padding: 18px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+video {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 12px 0;
+    background: #000;
+}
+
+form {
+    margin: 12px 0;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    font: inherit;
+}
+
+.filter-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filter-form select {
+    width: auto;
+    min-width: 220px;
+    margin: 0;
+}
+
+.meta {
+    color: #666;
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+.form-page {
+    max-width: 520px;
+}
+
+.comment {
+    max-width: 600px;
+    margin: 10px 0;
+    border-left: 4px solid #f5b700;
+    padding: 10px;
+    background: #f7f7f7;
+}
+
+.comment p {
+    margin: 6px 0;
+}

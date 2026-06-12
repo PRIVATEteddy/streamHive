@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <strong>Corn Hive</strong>
+            <a href="../index.php">Terug</a>
+        </nav>
+    </header>
+
+    <main class="form-page">
+        <div class="card">
+            <h1>Video uploaden</h1>
+            <form action="upload.php" method="POST" enctype="multipart/form-data">
+                <input type="text" name="title" placeholder="Titel" required>
+                <textarea name="description" placeholder="Beschrijving"></textarea>
+                <input type="number" name="category_id" placeholder="Category id" required>
+                <input type="file" name="video" accept="video/*" required>
+                <button type="submit" name="upload">Upload</button>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
